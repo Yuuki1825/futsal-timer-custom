@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useMatch } from '../state/MatchContext';
 import { MAX_HALF_MINUTES, MIN_HALF_MINUTES } from '../types';
 
-const PRESETS = [10, 15, 20, 25];
+const PRESETS = [10, 12, 15, 20];
 
 function clampMinutes(n: number): number {
   return Math.min(MAX_HALF_MINUTES, Math.max(MIN_HALF_MINUTES, Math.round(n)));
